@@ -1480,7 +1480,6 @@ jobs:
       with:
         name: cpu-graph-plugin-coverage-py3.12
         path: build/changed-line-coverage/artifacts/cpu-plugins
-        if-no-files-found: ignore
         merge-multiple: true
 
     - name: Changed-line coverage gate
